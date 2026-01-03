@@ -1,0 +1,11 @@
+# Audio recording and playback
+sounddevice>=0.4.6  # Records and plays audio from your microphone/speakers
+soundfile>=0.12.1   # Saves audio to files (WAV format)
+cffi>=1.15.0        # Required by soundfile
+
+# Audio processing and effects
+numpy>=1.26.0       # Mathematical operations on audio data (arrays of numbers)
+scipy>=1.11.0       # Scientific computing - used for signal processing and effects
+
+# Note: These are well-established libraries used by millions of developers
+# They make audio processing much easier than doing everything from scratch!
